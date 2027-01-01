@@ -3,7 +3,7 @@
 # under baselines/. Under pin_policy.head = "last-g-good" it keeps that commit until the
 # reference builds and boots a newer one (04.6).
 
-as_of = "2026-12-31T22:40:41Z"
+as_of = "2027-01-01T22:40:09Z"
 
 [[pin]]
 name = "freebsd-main"
@@ -15,10 +15,10 @@ version = "16.0-CURRENT"
 cadence = "nightly"
 repo = "https://github.com/freebsd/freebsd-src"
 branch = "main"
-commit = "214402a83ec03cf2085d25a8bc42d2bf3c9b1719"
-date = "2026-12-31T22:19:52Z"
-head = "214402a83ec03cf2085d25a8bc42d2bf3c9b1719"
-head_date = "2026-12-31T22:19:52Z"
+commit = "97b07742be04160e4ac21c3b8eed6424189c1f59"
+date = "2027-01-01T21:34:51Z"
+head = "97b07742be04160e4ac21c3b8eed6424189c1f59"
+head_date = "2027-01-01T21:34:51Z"
 reference = "untried"
 
 [[pin]]
@@ -31,10 +31,10 @@ version = "15.2-STABLE"
 cadence = "nightly"
 repo = "https://github.com/freebsd/freebsd-src"
 branch = "stable/15"
-commit = "52d3c4052d3fde90756936f7f4ba0b3dc1c36c6b"
-date = "2026-12-31T22:30:49Z"
-head = "52d3c4052d3fde90756936f7f4ba0b3dc1c36c6b"
-head_date = "2026-12-31T22:30:49Z"
+commit = "f516582897d322f753cd6f770629a68ac8dd4b24"
+date = "2026-12-31T23:33:32Z"
+head = "f516582897d322f753cd6f770629a68ac8dd4b24"
+head_date = "2026-12-31T23:33:32Z"
 reference = "untried"
 eol = "2029-12-31"
 
@@ -107,8 +107,8 @@ repo = "https://github.com/NetBSD/src"
 branch = "trunk"
 commit = "3c50f59789893ab1f71051686347e79c7b2e8327"
 date = "2026-11-08T21:31:26Z"
-head = "57bd553369e4aa727b3d986cad5ae7cf29cc2f5a"
-head_date = "2026-12-31T12:58:28Z"
+head = "307e8f9d6542cfe7d1bee6ad66b32a297f2eba29"
+head_date = "2027-01-01T07:38:21Z"
 reference = "good"
 gcc = "14.4.0"
 
